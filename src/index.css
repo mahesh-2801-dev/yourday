@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2D0B5A;
+  --color-secondary: #0A0E27;
+  --color-accent: #E5B7A1;
+  --color-neon-purple: #B026FF;
+}
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #020617;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+#root {
+  width: 100%;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(176, 38, 255, 0.8), 0 0 20px rgba(176, 38, 255, 0.5);
+}
+
+/* Butterfly Animations */
+@keyframes flutter {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+
+  50% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  75% {
+    transform: translateY(10px) rotate(5deg);
+  }
+}
+
+@keyframes fly-around {
+  0% {
+    transform: translate(0, 0) scaleX(1);
+  }
+
+  25% {
+    transform: translate(50px, -20px) scaleX(-1);
+  }
+
+  50% {
+    transform: translate(100px, 0) scaleX(1);
+  }
+
+  75% {
+    transform: translate(50px, 20px) scaleX(-1);
+  }
+
+  100% {
+    transform: translate(0, 0) scaleX(1);
+  }
+}
+
+.butterfly {
+  animation: flutter 3s ease-in-out infinite, fly-around 12s linear infinite;
+  display: inline-block;
+}
+
+.butterfly-delay-1 {
+  animation-delay: 1s, 0s;
+}
+
+.butterfly-delay-2 {
+  animation-delay: 0.5s, 4s;
+}
+
+.butterfly-delay-3 {
+  animation-delay: 1.5s, 8s;
+}
+
+.garden-bg {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
